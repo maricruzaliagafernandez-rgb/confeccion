@@ -1,0 +1,645 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Moda para Varones | MODA PARA TODOS</title>
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#f4f4f4;
+    color:#333;
+}
+
+/* ===== HEADER ===== */
+
+header{
+    background:linear-gradient(90deg,#0d1b2a,#1b263b);
+    color:white;
+    padding:25px;
+}
+
+.banner{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:20px;
+    flex-wrap:wrap;
+    text-align:center;
+}
+
+.logo{
+    width:120px;
+    height:120px;
+    border-radius:50%;
+    background:white;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    color:#1b263b;
+    font-size:3rem;
+}
+
+.banner-text h1{
+    font-size:3rem;
+}
+
+.banner-text p{
+    margin-top:10px;
+    font-size:1.2rem;
+}
+
+/* ===== MENU ===== */
+
+nav{
+    background:#1b263b;
+    padding:15px;
+    text-align:center;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin:0 15px;
+    font-weight:bold;
+    transition:0.3s;
+}
+
+nav a:hover{
+    color:#ffd60a;
+}
+
+/* ===== HERO ===== */
+
+.hero{
+    height:450px;
+
+    background:
+    linear-gradient(rgba(0,0,0,0.6),rgba(0,0,0,0.6)),
+    url('https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?q=80&w=1600');
+
+    background-size:cover;
+    background-position:center;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+
+    color:white;
+    padding:20px;
+}
+
+.hero h2{
+    font-size:3.5rem;
+}
+
+.hero p{
+    margin-top:15px;
+    font-size:1.3rem;
+}
+
+/* ===== OFERTAS ===== */
+
+.ofertas{
+    background:#ffd60a;
+    text-align:center;
+    padding:20px;
+    font-size:1.4rem;
+    font-weight:bold;
+    color:#111;
+}
+
+/* ===== CONTENIDO ===== */
+
+main{
+    max-width:1300px;
+    margin:auto;
+    padding:60px 20px;
+}
+
+.titulo{
+    text-align:center;
+    margin-bottom:40px;
+}
+
+.titulo h2{
+    color:#1b263b;
+    font-size:2.8rem;
+}
+
+.titulo p{
+    margin-top:10px;
+    font-size:1.1rem;
+}
+
+/* ===== GALERIA ===== */
+
+.galeria{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:30px;
+}
+
+.card{
+    background:white;
+    border-radius:15px;
+    overflow:hidden;
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+}
+
+.card img{
+    width:100%;
+    height:320px;
+    object-fit:cover;
+}
+
+.card-content{
+    padding:20px;
+}
+
+.card-content h3{
+    color:#1b263b;
+    margin-bottom:10px;
+}
+
+.precio{
+    color:red;
+    font-weight:bold;
+    margin-top:10px;
+    font-size:1.2rem;
+}
+
+/* ===== BENEFICIOS ===== */
+
+.beneficios{
+    margin-top:80px;
+}
+
+.beneficios-box{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:25px;
+}
+
+.beneficio{
+    background:white;
+    padding:30px;
+    text-align:center;
+    border-radius:15px;
+    box-shadow:0 5px 12px rgba(0,0,0,0.1);
+}
+
+.beneficio i{
+    font-size:3rem;
+    color:#1b263b;
+    margin-bottom:15px;
+}
+
+/* ===== FOOTER ===== */
+
+footer{
+    background:#0d1b2a;
+    color:white;
+    padding:40px 20px;
+    margin-top:70px;
+}
+
+.footer-container{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:30px;
+    max-width:1200px;
+    margin:auto;
+}
+
+footer h3{
+    color:#ffd60a;
+    margin-bottom:15px;
+}
+
+footer a{
+    color:white;
+    text-decoration:none;
+    display:block;
+    margin-bottom:10px;
+}
+
+footer a:hover{
+    color:#ffd60a;
+}
+
+.social a{
+    display:inline-block;
+    margin-right:15px;
+    font-size:1.8rem;
+}
+
+.copy{
+    text-align:center;
+    margin-top:30px;
+    border-top:1px solid rgba(255,255,255,0.2);
+    padding-top:15px;
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- ===== HEADER ===== -->
+
+<header>
+
+<div class="banner">
+
+<div class="logo">
+<i class="fas fa-user-tie"></i>
+</div>
+
+<div class="banner-text">
+
+<a href="C:\Users\USER02\Downloads\confeccion para la feria.html" class="logo-link">
+    <h1>MODA PARA TODOS</h1>
+</a>
+
+
+<p>
+Colección Exclusiva para Varones
+</p>
+
+</div>
+
+</div>
+
+</header>
+
+<!-- ===== MENU ===== -->
+
+<nav>
+
+<a href="#">Inicio</a>
+<a href="#galeria">Galería</a>
+<a href="#beneficios">Beneficios</a>
+<a href="#contacto">Contacto</a>
+
+</nav>
+
+<!-- ===== HERO ===== -->
+
+<section class="hero">
+
+<div>
+
+<h2>Moda Masculina Moderna</h2>
+
+<p>
+Las mejores prendas urbanas y deportivas para varones.
+</p>
+
+</div>
+
+</section>
+
+<!-- ===== OFERTAS ===== -->
+
+<div class="ofertas">
+
+🔥 DESCUENTOS ESPECIALES EN ROPA PARA VARONES HASTA 50% 🔥
+
+</div>
+
+<!-- ===== MAIN ===== -->
+
+<main>
+
+<section id="galeria">
+
+<div class="titulo">
+
+<h2>Galería de Ropa para Varones</h2>
+
+<p>
+Moda casual, deportiva y elegante de Nike, Puma, Adidas y Punto.
+</p>
+
+</div>
+
+<div class="galeria">
+
+<!-- TARJETA 1 -->
+
+<div class="card">
+
+<img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?q=80&w=1200">
+
+<div class="card-content">
+
+<h3>Conjunto Deportivo Nike</h3>
+
+<p>
+Ropa deportiva moderna y cómoda para cualquier ocasión.
+</p>
+
+<p class="precio">
+S/. 119.90
+</p>
+
+</div>
+
+</div>
+
+<!-- TARJETA 2 -->
+
+<div class="card">
+
+<img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?q=80&w=1200">
+
+<div class="card-content">
+
+<h3>Casaca Urbana Puma</h3>
+
+<p>
+Diseños exclusivos con acabados premium.
+</p>
+
+<p class="precio">
+S/. 49.90
+</p>
+
+</div>
+
+</div>
+
+<!-- TARJETA 3 -->
+
+<div class="card">
+
+<img src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?q=80&w=1200">
+
+<div class="card-content">
+
+<h3>Outfit Elegante Adidas</h3>
+
+<p>
+Moda elegante y juvenil para eventos especiales.
+</p>
+
+<p class="precio">
+S/. 149.90
+</p>
+
+</div>
+
+</div>
+
+<!-- TARJETA 4 -->
+
+<div class="card">
+
+<img src="https://images.unsplash.com/photo-1492562080023-ab3db95bfbce?q=80&w=1200">
+
+<div class="card-content">
+
+<h3>Moda Casual Punto</h3>
+
+<p>
+Prendas cómodas y modernas para uso diario.
+</p>
+
+<p class="precio">
+S/. 99.90
+</p>
+
+</div>
+
+</div>
+
+<!-- TARJETA 5 -->
+
+<div class="card">
+
+<img src="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?q=80&w=1200">
+
+<div class="card-content">
+
+<h3>Conjunto Urbano Premium</h3>
+
+<p>
+Moda juvenil urbana con diseños modernos.
+</p>
+
+<p class="precio">
+S/. 99.90
+</p>
+
+</div>
+
+</div>
+
+<!-- TARJETA 6 -->
+
+<div class="card">
+
+<img src="https://images.unsplash.com/photo-1521119989659-a83eee488004?q=80&w=1200">
+
+<div class="card-content">
+
+<h3>Ropa Deportiva Adidas</h3>
+
+<p>
+Perfecto para entrenamiento y estilo casual.
+</p>
+
+<p class="precio">
+S/. 149.90
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ===== BENEFICIOS ===== -->
+
+<section class="beneficios" id="beneficios">
+
+<div class="titulo">
+
+<h2>¿Por Qué Elegirnos?</h2>
+
+</div>
+
+<div class="beneficios-box">
+
+<div class="beneficio">
+
+<i class="fas fa-star"></i>
+
+<h3>Diseños Modernos</h3>
+
+<p>
+Prendas exclusivas y modernas para varones.
+</p>
+
+</div>
+
+<div class="beneficio">
+
+<i class="fas fa-check-circle"></i>
+
+<h3>Calidad Premium</h3>
+
+<p>
+Excelentes acabados y telas resistentes.
+</p>
+
+</div>
+
+<div class="beneficio">
+
+<i class="fas fa-tags"></i>
+
+<h3>Precios Accesibles</h3>
+
+<p>
+Moda de calidad al mejor precio.
+</p>
+
+</div>
+
+<div class="beneficio">
+
+<i class="fas fa-truck"></i>
+
+<h3>Delivery Seguro</h3>
+
+<p>
+Entregas rápidas y puntuales.
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+</main>
+
+<!-- ===== FOOTER ===== -->
+
+<footer id="contacto">
+
+<div class="footer-container">
+
+<!-- MARCAS -->
+
+<div>
+
+<h3>Marcas Internacionales</h3>
+
+<a href="https://www.nike.com" target="_blank">
+Nike
+</a>
+
+<a href="https://www.adidas.com" target="_blank">
+Adidas
+</a>
+
+<a href="https://us.puma.com" target="_blank">
+Puma
+</a>
+
+<a href="#">
+Punto
+</a>
+
+</div>
+
+<!-- REDES -->
+
+<div>
+
+<h3>Redes Sociales</h3>
+
+<div class="social">
+
+<a href="https://wa.me/51902330885" target="_blank">
+<i class="fab fa-whatsapp"></i>
+</a>
+
+<a href="https://facebook.com" target="_blank">
+<i class="fab fa-facebook"></i>
+</a>
+
+<a href="https://tiktok.com" target="_blank">
+<i class="fab fa-tiktok"></i>
+</a>
+
+</div>
+
+<p>
+WhatsApp: 902330885
+</p>
+
+<p>
+Facebook: Maricruz Aliaga Fernandez
+</p>
+
+<p>
+TikTok: Maricruz Aliaga Fernandez
+</p>
+
+</div>
+
+<!-- CONTACTO -->
+
+<div>
+
+<h3>Contacto</h3>
+
+<p>
+📍 JR Blanco Encalada S/N - Barrio Vista Alegre
+</p>
+
+<p>
+🚚 Delivery y Ventas Presenciales
+</p>
+
+<p>
+🕒 Atención de Lunes a Sábado
+</p>
+
+</div>
+
+</div>
+
+<div class="copy">
+
+© 2026 MODA PARA TODOS - Todos los derechos reservados
+
+</div>
+
+</footer>
+
+</body>
+</html>

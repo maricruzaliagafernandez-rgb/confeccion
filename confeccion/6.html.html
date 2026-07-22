@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Uniformes Escolares | Moda Para Todos</title>
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#f5f5f5;
+}
+
+/*================ ENCABEZADO ================*/
+
+header{
+    background:#8B5E3C;
+    color:white;
+    padding:18px 8%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.logo h1{
+    font-size:32px;
+}
+
+.logo p{
+    font-size:15px;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin-left:25px;
+    font-weight:bold;
+}
+
+nav a:hover{
+    color:#FFE9C7;
+}
+
+/*================ BANNER ================*/
+
+.banner{
+    background:linear-gradient(rgba(0,0,0,.45),rgba(0,0,0,.45)),
+    url("https://images.unsplash.com/photo-1513258496099-48168024aec0?w=1600");
+    background-size:cover;
+    background-position:center;
+    height:420px;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    color:white;
+}
+
+.banner h2{
+    font-size:52px;
+}
+
+.banner p{
+    margin-top:15px;
+    font-size:22px;
+}
+
+.btn{
+    display:inline-block;
+    margin-top:25px;
+    background:#D2B48C;
+    color:#4B2E1F;
+    padding:14px 35px;
+    border-radius:30px;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+/*================ CATALOGO ================*/
+
+.titulo{
+    text-align:center;
+    margin:60px 0 20px;
+    color:#8B5E3C;
+    font-size:40px;
+}
+
+.catalogo{
+    width:90%;
+    margin:auto;
+
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:35px;
+    margin-bottom:70px;
+}
+
+.tarjeta{
+    background:white;
+    border-radius:18px;
+    overflow:hidden;
+    box-shadow:0 8px 20px rgba(0,0,0,.15);
+    transition:.4s;
+}
+
+.tarjeta:hover{
+    transform:translateY(-8px);
+}
+
+.tarjeta img{
+    width:100%;
+    height:320px;
+    object-fit:cover;
+}
+
+.info{
+    padding:25px;
+}
+
+.info h3{
+    color:#8B5E3C;
+    margin-bottom:15px;
+}
+
+.info p{
+    line-height:1.7;
+}
+
+.precio{
+    color:red;
+    font-size:22px;
+    margin:18px 0;
+    font-weight:bold;
+}
+
+.boton{
+    display:inline-block;
+    background:#8B5E3C;
+    color:white;
+    text-decoration:none;
+    padding:10px 22px;
+    border-radius:30px;
+}
+
+/*================ BENEFICIOS ================*/
+
+.beneficios{
+    background:white;
+    padding:70px 10%;
+}
+
+.lista{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:25px;
+}
+
+.item{
+    background:#F7F1EB;
+    padding:30px;
+    border-radius:15px;
+    text-align:center;
+}
+
+.item h4{
+    color:#8B5E3C;
+    margin:15px;
+}
+
+/*================ CONTACTO ================*/
+
+.contacto{
+    background:#8B5E3C;
+    color:white;
+    text-align:center;
+    padding:60px;
+}
+
+footer{
+    background:#5A3D2B;
+    color:white;
+    text-align:center;
+    padding:18px;
+}
+
+@media(max-width:900px){
+
+.catalogo{
+grid-template-columns:1fr;
+}
+
+.lista{
+grid-template-columns:1fr;
+}
+
+.banner h2{
+font-size:35px;
+}
+
+header{
+flex-direction:column;
+}
+
+nav{
+margin-top:15px;
+}
+
+}
+</style>
+
+</head>
+<body>
+
+<header>
+
+<div class="logo">
+
+
+<i class="fas fa-child"></i>
+</div>
+
+<div class="banner-text">
+
+<a href="C:\Users\USER02\Downloads\confeccion para la feria.html" class="logo-link">
+
+
+<h1>Moda Para Todos</h1>
+<p>Confección Profesional de Uniformes</p>
+</div>
+
+<nav>
+
+<a href="#">Inicio</a>
+<a href="#">Uniformes</a>
+<a href="#">Nosotros</a>
+<a href="#">Contacto</a>
+
+</nav>
+
+</header>
+
+<section class="banner">
+
+<div>
+
+<h2>Uniformes Escolares de Calidad</h2>
+
+<p>Confeccionamos uniformes para niños, niñas, señoritas y jóvenes.</p>
+
+</div>
+
+</section>
+
+<h2 class="titulo">Nuestros Uniformes</h2>
+
+<section class="catalogo">
+
+<div class="tarjeta">
+
+<img src="C:\Users\USER02\Downloads\uniformenino.jpg">
+
+<div class="info">
+
+<h3>Uniformes para Niños</h3>
+
+<p>Uniformes resistentes, cómodos y confeccionados con telas de excelente calidad para el uso diario.</p>
+
+<p class="precio">Desde S/. 79.90</p>
+
+
+</div>
+
+</div>
+
+<div class="tarjeta">
+
+<img src="C:\Users\USER02\Downloads\uniformenina.jpg">
+
+<div class="info">
+
+<h3>Uniformes para Niñas</h3>
+
+<p>Faldas, blusas, chompas y buzos escolares confeccionados con acabados profesionales.</p>
+
+<p class="precio">Desde S/. 89.90</p>
+
+
+</div>
+
+</div>
+
+<div class="tarjeta">
+
+<img src="C:\Users\USER02\Downloads\uniformesenorita.jpg">
+
+<div class="info">
+
+<h3>Uniformes para Señoritas</h3>
+
+<p>Uniformes modernos y elegantes con diseños personalizados para instituciones educativas.</p>
+
+<p class="precio">Desde S/. 99.90</p>
+
+</div>
+
+</div>
+
+<div class="tarjeta">
+
+<img src="C:\Users\USER02\Downloads\uniformejoven.jpg">
+
+<div class="info">
+
+<h3>Uniformes para Jóvenes</h3>
+
+<p>Casacas, pantalones, polos y buzos escolares elaborados con materiales duraderos.</p>
+
+<p class="precio">Desde S/. 109.90</p>
+
+
+
+</div>
+
+</div>
+
+</section>
+
+<section class="beneficios">
+
+<h2 class="titulo">¿Por qué elegirnos?</h2>
+
+<div class="lista">
+
+<div class="item">
+<h4>🧵 Diseños Exclusivos</h4>
+<p>Uniformes modernos y personalizados.</p>
+</div>
+
+<div class="item">
+<h4>⭐ Excelente Calidad</h4>
+<p>Materiales resistentes y cómodos.</p>
+</div>
+
+<div class="item">
+<h4>💰 Precios Accesibles</h4>
+<p>La mejor relación calidad-precio.</p>
+</div>
+
+<div class="item">
+<h4>🚚 Entregas Puntuales</h4>
+<p>Cumplimos con cada pedido a tiempo.</p>
+</div>
+
+</div>
+
+</section>
+
+<section class="contacto">
+
+<h2>Solicita tu Cotización</h2>
+
+<br>
+
+<p>📍 Chupaca - Junín</p>
+
+<p>📱 WhatsApp: 902 330 885</p>
+
+<p>📧 modaparatodos@gmail.com</p>
+
+</section>
+
+<footer>
+
+© 2026 Moda Para Todos | Confección Profesional de Uniformes Escolares.
+
+</footer>
+
+</body>
+</html>

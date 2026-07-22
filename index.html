@@ -1,0 +1,1505 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>MODA PARA TODOS</title>
+
+<!-- ICONOS -->
+<link rel="stylesheet" >
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+.chat-icon{
+    position:fixed;
+    bottom:20px;
+    right:20px;
+    width:65px;
+    height:65px;
+    background:#ff4081;
+    color:white;
+    border-radius:50%;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-size:30px;
+    cursor:pointer;
+    box-shadow:0 5px 15px rgba(0,0,0,.3);
+    transition:.3s;
+    z-index:999;
+}
+
+.chat-icon:hover{
+    transform:scale(1.1);
+}
+
+.chat{
+    position:fixed;
+    bottom:100px;
+    right:20px;
+    width:320px;
+    background:white;
+    border-radius:15px;
+    overflow:hidden;
+    box-shadow:0 10px 25px rgba(0,0,0,.3);
+    display:none;
+    z-index:999;
+}
+
+.chat-header{
+    background:#ff4081;
+    color:white;
+    padding:15px;
+    font-weight:bold;
+    display:flex;
+    justify-content:space-between;
+}
+
+.chat-header span{
+    cursor:pointer;
+}
+
+.chat-body{
+    padding:15px;
+}
+
+.chat-body button{
+    width:100%;
+    margin-top:10px;
+    padding:10px;
+    border:none;
+    background:#ff4081;
+    color:white;
+    border-radius:8px;
+    cursor:pointer;
+}
+
+.chat-body button:hover{
+    background:#d81b60;
+}
+body{
+    background:#f4f6f9;
+    color:#333;
+}
+
+/* ===== HEADER ===== */
+
+header{
+    background:linear-gradient(90deg,#111,#c2185b);
+    color:white;
+    padding:20px;
+    box-shadow:0 4px 10px rgba(0,0,0,0.3);
+}
+
+.banner{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:20px;
+    flex-wrap:wrap;
+    text-align:center;
+}
+
+.logo{
+    width:130px;
+    height:130px;
+    border-radius:50%;
+    background:white;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    overflow:hidden;
+    box-shadow:0 0 20px rgba(255,255,255,.6);
+}
+
+.logo-img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    border-radius:50%;
+}
+.banner-text h1{
+    font-size:3.2rem;
+}
+
+.banner-text p{
+    margin-top:10px;
+    font-size:1.2rem;
+}
+
+/* ===== MENU ===== */
+
+nav{
+    background:#880e4f;
+    padding:15px;
+    text-align:center;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin:0 15px;
+    font-weight:bold;
+    transition:0.3s;
+}
+
+nav a:hover{
+    color:#ffeb3b;
+}
+
+/* ===== HERO ===== */
+
+.hero{
+    height:500px;
+
+    background:
+    linear-gradient(rgba(0,0,0,0.6),rgba(0,0,0,0.6)),
+    url('https://images.unsplash.com/photo-1523398002811-999ca8dec234?q=80&w=1600');
+
+    background-size:cover;
+    background-position:center;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+
+    color:white;
+    padding:20px;
+}
+
+.hero h2{
+    font-size:3.5rem;
+}
+
+.hero p{
+    margin-top:15px;
+    font-size:1.3rem;
+}
+
+/* ===== OFERTAS ===== */
+
+.ofertas{
+    background:#ffeb3b;
+    color:#111;
+    text-align:center;
+    padding:20px;
+    font-size:1.4rem;
+    font-weight:bold;
+}
+
+.galeria{
+    text-align:center;
+    padding:50px;
+}
+
+.carrusel{
+    width:300px;
+    height:300px;
+    margin:auto;
+    perspective:1000px;
+}
+
+.contenedor{
+    width:100%;
+    height:100%;
+    position:relative;
+    transform-style:preserve-3d;
+    animation:girar 15s infinite linear;
+}
+
+.contenedor img{
+    position:absolute;
+    width:180px;
+    height:220px;
+    object-fit:cover;
+    left:60px;
+    top:40px;
+    border-radius:15px;
+    box-shadow:0 5px 15px gray;
+}
+
+/* Posición de cada imagen */
+
+.contenedor img:nth-child(1){
+    transform:rotateY(0deg) translateZ(450px);
+}
+
+.contenedor img:nth-child(2){
+    transform:rotateY(45deg) translateZ(450px);
+}
+
+.contenedor img:nth-child(3){
+    transform:rotateY(90deg) translateZ(450px);
+}
+
+.contenedor img:nth-child(4){
+    transform:rotateY(135deg) translateZ(450px);
+}
+
+.contenedor img:nth-child(5){
+    transform:rotateY(180deg) translateZ(450px);
+}
+
+.contenedor img:nth-child(6){
+    transform:rotateY(225deg) translateZ(450px);
+}
+ .contenedor img:nth-child(7){
+    transform:rotateY(270deg) translateZ(450px);
+}
+
+.contenedor img:nth-child(8){
+    transform:rotateY(315deg) translateZ(450px);
+}
+
+
+
+
+
+@keyframes girar{
+    from{
+        transform:rotateY(0deg);
+    }
+    to{
+        transform:rotateY(360deg);
+    }
+}
+/* Ubicación circular de las prendas */
+
+.contenedor img:nth-child(1){
+    transform:rotateY(0deg) translateZ(300px);
+}
+
+.contenedor img:nth-child(2){
+    transform:rotateY(45deg) translateZ(300px);
+}
+
+.contenedor img:nth-child(3){
+    transform:rotateY(90deg) translateZ(300px);
+}
+
+.contenedor img:nth-child(4){
+    transform:rotateY(135deg) translateZ(300px);
+}
+
+.contenedor img:nth-child(5){
+    transform:rotateY(180deg) translateZ(300px);
+}
+
+.contenedor img:nth-child(6){
+    transform:rotateY(225deg) translateZ(300px);
+}
+.contenedor img:nth-child(7){
+    transform:rotateY(270deg) translateZ(300px);
+}
+.contenedor img:nth-child(8){
+    transform:rotateY(315deg) translateZ(300px);
+}
+
+
+@keyframes girar{
+
+    from{
+        transform:rotateY(0deg);
+    }
+
+    to{
+        transform:rotateY(360deg);
+    }
+
+}
+
+
+/* Pausar cuando el cliente observa */
+
+.contenedor:hover{
+    animation-play-state:paused;
+}
+/*=========================
+      NUESTRA EMPRESA
+=========================*/
+
+.institucion{
+
+    background:#f5f5f5;
+    padding:80px 20px;
+
+}
+
+.titulo-principal{
+
+    text-align:center;
+    margin-bottom:50px;
+
+}
+
+.titulo-principal h1{
+
+    font-size:55px;
+    color:#8B5E3C;
+    margin-bottom:10px;
+
+}
+
+.titulo-principal p{
+
+    color:#666;
+    font-size:18px;
+
+}
+
+/*=========================
+        TARJETAS
+=========================*/
+
+.contenedor-cards{
+
+    display:flex;
+    justify-content:center;
+    gap:30px;
+    flex-wrap:wrap;
+
+}
+
+.card{
+
+    width:420px;
+    min-height:600px;
+
+    padding:35px;
+
+    border-radius:15px;
+
+    box-shadow:0 5px 20px rgba(0,0,0,.15);
+
+    transition:.4s;
+
+}
+
+.card:hover{
+
+    transform:translateY(-10px);
+
+}
+
+/* Historia */
+
+.historia{
+
+    background:#f4f1eb;
+
+}
+
+/* Misión */
+
+.mision{
+
+    background:#8B5E3C;
+    color:black;
+
+}
+
+.mision h2{
+
+    color:white !important;
+
+}
+
+/* Visión */
+
+.vision{
+
+    background:#f4f1eb;
+
+}
+
+.icono{
+
+    font-size:55px;
+    text-align:center;
+    margin-bottom:20px;
+
+}
+
+.card h2{
+
+    text-align:center;
+    font-size:45px;
+    color:#8B5E3C;
+    margin-bottom:25px;
+
+}
+
+.card p{
+
+    text-align:justify;
+    line-height:2;
+    font-size:18px;
+
+}
+
+/*=========================
+      RESPONSIVE
+=========================*/
+
+@media(max-width:1200px){
+
+.card{
+
+    width:100%;
+
+}
+
+}
+/*==========================
+        OBJETIVOS
+===========================*/
+
+.objetivos{
+
+    padding:90px 8%;
+    background:#ffffff;
+
+}
+
+.titulo-objetivos{
+
+    text-align:center;
+    margin-bottom:60px;
+
+}
+
+.titulo-objetivos h1{
+
+    font-size:48px;
+    color:#8B5E3C;
+
+}
+
+.titulo-objetivos p{
+
+    color:#666;
+    margin-top:15px;
+    font-size:18px;
+
+}
+
+.contenedor-objetivos{
+
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(340px,1fr));
+    gap:30px;
+
+}
+
+.objetivo-card{
+
+    background:#f8f5f1;
+    padding:35px;
+    border-radius:20px;
+    box-shadow:0 10px 20px rgba(0,0,0,.12);
+    transition:.4s;
+
+}
+
+.objetivo-card:hover{
+
+    transform:translateY(-10px);
+
+}
+
+.icono-objetivo{
+
+    width:85px;
+    height:85px;
+    margin:auto;
+    border-radius:50%;
+    background:#D2B48C;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    margin-bottom:20px;
+
+}
+
+.icono-objetivo i{
+
+    color:white;
+    font-size:35px;
+
+}
+
+.objetivo-card h2{
+
+    text-align:center;
+    color:#8B5E3C;
+    margin-bottom:20px;
+    font-size:34px;
+
+}
+
+.objetivo-card p{
+
+    text-align:justify;
+    line-height:1.8;
+    color:#444;
+
+}
+
+.objetivo-card ul{
+
+    list-style:none;
+    line-height:2;
+    color:#444;
+}
+
+
+
+
+
+/* ===== CONTENIDO ===== */
+
+main{
+    max-width:1200px;
+    margin:auto;
+    padding:60px 20px;
+}
+
+.titulo{
+    text-align:center;
+    margin-bottom:40px;
+}
+
+.titulo h2{
+    color:#c2185b;
+    font-size:2.5rem;
+}
+
+.titulo p{
+    margin-top:15px;
+    font-size:1.1rem;
+}
+
+/* ===== TARJETAS ===== */
+
+.cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+    gap:30px;
+}
+
+.card{
+    background:white;
+    border-radius:15px;
+    overflow:hidden;
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+}
+
+.card img{
+    width:100%;
+    height:250px;
+    object-fit:cover;
+}
+
+.card-content{
+    padding:20px;
+}
+
+.card-content h3{
+    color:#c2185b;
+    margin-bottom:10px;
+}
+
+.precio{
+    color:red;
+    font-weight:bold;
+    margin-top:10px;
+}
+
+/* ===== BENEFICIOS ===== */
+
+.beneficios{
+    margin-top:70px;
+}
+
+.beneficios-box{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:25px;
+}
+
+.beneficio{
+    background:white;
+    padding:30px;
+    border-radius:15px;
+    text-align:center;
+    box-shadow:0 5px 12px rgba(0,0,0,0.1);
+}
+
+.beneficio i{
+    font-size:3rem;
+    color:#c2185b;
+    margin-bottom:15px;
+}
+
+/* ===== SUCURSALES ===== */
+
+.sucursales{
+    margin-top:70px;
+}
+
+.sucursal-box{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+    gap:30px;
+}
+
+.sucursal{
+    background:white;
+    padding:30px;
+    border-radius:15px;
+    box-shadow:0 5px 12px rgba(0,0,0,0.1);
+}
+
+/* ===== MAPA ===== */
+
+.mapa{
+    margin-top:70px;
+}
+
+iframe{
+    width:100%;
+    height:400px;
+    border:none;
+    border-radius:15px;
+}
+
+/* ===== FOOTER ===== */
+
+footer{
+    background:#4a0033;
+    color:white;
+    margin-top:70px;
+    padding:40px 20px;
+}
+
+.footer-container{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:30px;
+    max-width:1200px;
+    margin:auto;
+}
+
+footer h3{
+    color:#ffeb3b;
+    margin-bottom:15px;
+}
+
+footer a{
+    color:white;
+    text-decoration:none;
+    display:block;
+    margin-bottom:10px;
+    transition:0.3s;
+}
+
+footer a:hover{
+    color:#ffeb3b;
+    padding-left:5px;
+}
+
+.social a{
+    display:inline-block;
+    margin-right:15px;
+    font-size:1.8rem;
+}
+
+.copy{
+    text-align:center;
+    margin-top:30px;
+    border-top:1px solid rgba(255,255,255,0.2);
+    padding-top:15px;
+}
+
+</style>
+</head>
+<!-- Botón del chat -->
+<div class="chat-icon" onclick="abrirChat()">
+    💬
+</div>
+
+<!-- Ventana del chat -->
+<div class="chat" id="chat">
+    <div class="chat-header">
+        Moda Para Todos
+        <span onclick="cerrarChat()">✖</span>
+    </div>
+
+    <div class="chat-body">
+        <p>👋 ¡Hola!</p>
+        <p>¿En qué podemos ayudarte?</p>
+
+        <button onclick="respuesta('ropa')">👕 Ver productos</button>
+        <button onclick="respuesta('horario')">🕒 Horarios</button>
+        <button onclick="respuesta('ubicacion')">📍 Ubicación</button>
+
+        <div id="respuesta"></div>
+    </div>
+</div>   
+
+<body>
+<!-- ===== HEADER ===== -->
+
+<header>
+
+<div class="banner">
+
+    <div class="logo">
+        <img src="C:\Users\USER02\Downloads/logo.png" , width="128" height="125" alt="Moda Para Todos">
+    </div>
+
+    <div class="banner-text">
+        <h1>MODA PARA TODOS</h1>
+
+        <p>Centro de Negocios de Confección Textil</p>
+
+        <span class="eslogan">
+            Confeccionando calidad para toda la familia
+        </span>
+
+    </div>
+
+</div>
+
+</header>
+
+<!-- ===== MENU ===== -->
+
+<nav>
+
+<a href="#">Inicio</a>
+<a href="#galeria">Galeria</a>
+<a href="#nosotros">Nosotros</a>
+<a href="#objetivos">Objetivos</a>
+<a href="#productos">Prendas</a>
+<a href="#beneficios">Beneficios</a>
+<a href="#sucursales">Sucursales</a>
+<a href="#contacto">Contacto</a>
+
+</nav>
+
+<!-- ===== HERO ===== -->
+
+<section class="hero">
+
+<div>
+
+<h2>Moda y Confección Para Toda la Familia</h2>
+
+<p>
+Prendas modernas y deportivas de marcas reconocidas.
+</p>
+
+</div>
+
+</section>
+
+<!-- ===== OFERTAS ===== -->
+
+<div class="ofertas">
+
+🔥 GRANDES OFERTAS Y DESCUENTOS HASTA 40% 🔥
+</div>
+
+
+
+<section class="galeria" id="galeria">
+
+    <h2>Nuestra Galería</h2>
+<br><br>
+    <div class="carrusel">
+        <div class="contenedor">
+            <img src="C:\Users\USER02\Downloads\modelovaron.jpg">
+            <img src="C:\Users\USER02\Downloads\modeloniña.jpg">
+            <img src="C:\Users\USER02\Downloads\modeloniño.jpg">
+            <img src="C:\Users\USER02\Downloads\modelomujer.jpg">
+            <img src="C:\Users\USER02\Downloads\uniformesenorita.jpg">
+            <img src="C:\Users\USER02\Downloads\modelonina2.jpg">
+			<img src="C:\Users\USER02\Downloads\modelonino2.jpg">
+			<img src="C:\Users\USER02\Downloads\modelomujer2.jpg">
+        </div>
+    </div>
+
+</section>
+
+
+
+
+
+<section class="nosotros" id="nosotros">
+
+    <div class="titulo">
+        <h1>Nuestra Empresa</h1>
+        <p>Confeccionando calidad para toda la familia.</p>
+    </div>
+
+    <div class="contenedor-cards">
+
+        <div class="card historia">
+
+            <div class="icono">📖</div>
+
+            <h2>Historia</h2>
+
+            <p>
+               Moda Para Todos nació en la provincia de Chupaca con el propósito de ofrecer prendas de vestir 
+			   de alta calidad para toda la familia. Fundada y dirigida por la costurera profesional 
+			   Maricruz Aliaga Fernández, la empresa se especializa en el diseño y confección de ropa 
+			   para damas, caballeros, niños y niñas, destacándose por sus diseños exclusivos, excelentes 
+			   acabados, precios accesibles y confecciones hechas a medida. Gracias al uso de maquinaria 
+			   profesional, materiales de primera calidad y la experiencia de su fundadora, cada prenda refleja 
+			   compromiso, creatividad y dedicación. A lo largo de los años, Moda Para Todos se ha consolidado como 
+			   una empresa confiable, reconocida por su puntualidad, atención personalizada y la satisfacción de sus 
+			   clientes. Hoy continúa innovando para ofrecer productos modernos y de calidad, con la visión de 
+			   convertirse en un referente del sector de la confección textil a nivel regional y nacional. </div>
+
+
+        <div class="card mision">
+
+            <div class="icono">🎯</div>
+
+            <h2>Misión</h2>
+
+            <p>
+           Diseñar, elaborar y comercializar prendas de vestir para toda la familia, ofreciendo productos
+de calidad, precios accesibles y una excelente atención al cliente, satisfaciendo las necesidades
+de nuestros consumidores y promoviendo el crecimiento económico y social de nuestra
+comunidad.
+
+		   </p>
+
+        </div>
+
+        <div class="card vision">
+
+            <div class="icono">👁️</div>
+
+            <h2>Visión</h2>
+
+            <p>
+              Ser una empresa de confección textil reconocida en la región por ofrecer prendas de vestir de
+alta calidad, modernas y accesibles para damas, caballeros, niños y niñas, contribuyendo al
+desarrollo económico de la comunidad y generando oportunidades de empleo.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!--==========================
+        OBJETIVOS
+===========================-->
+
+
+<section id="objetivos">
+    <div class="titulo-objetivos">
+	
+        <h1>Nuestros Objetivos</h1>
+        <p>Trabajamos con compromiso para ofrecer productos y servicios de la más alta calidad.</p>
+    </div>
+
+    <div class="contenedor-objetivos">
+
+        <!-- Objetivo General -->
+
+        <div class="objetivo-card">
+
+            <div class="icono-objetivo">
+			 <div class="icono">📈</div>
+                <i class="fas fa-bullseye"></i>
+            </div>
+
+            <h2>Objetivo General</h2>
+
+            <p>
+                Diseñar, confeccionar y comercializar prendas de vestir de alta calidad
+                para damas, caballeros, niños y niñas, ofreciendo diseños exclusivos,
+                excelentes acabados, precios accesibles y atención personalizada,
+                garantizando la satisfacción de nuestros clientes.
+            </p>
+
+        </div>
+
+        <!-- Objetivos Específicos -->
+
+        <div class="objetivo-card">
+
+            <div class="icono-objetivo">
+			 <div class="icono">📌</div>
+                <i class="fas fa-list-check"></i>
+            </div>
+
+            <h2>Objetivos Específicos</h2>
+
+            <ul>
+
+                <li>✔ Elaborar prendas con materiales de alta calidad.</li>
+
+                <li>✔ Ofrecer diseños modernos y personalizados.</li>
+
+                <li>✔ Garantizar entregas puntuales.</li>
+
+                <li>✔ Mantener precios accesibles.</li>
+
+                <li>✔ Innovar continuamente nuestros procesos.</li>
+
+            </ul>
+
+        </div>
+
+        
+		
+		
+		<!-- Compromiso -->
+
+        <div class="objetivo-card">
+
+            <div class="icono-objetivo">
+			 <div class="icono">🤝</div>
+                <i class="fas fa-handshake"></i>
+            </div>
+
+            <h2>Compromiso</h2>
+
+            <p>
+                Nos comprometemos a brindar un servicio responsable, transparente y
+                personalizado, fomentando relaciones de confianza con nuestros clientes,
+                promoviendo la mejora continua y contribuyendo al desarrollo económico
+                de la provincia de Chupaca.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+
+
+
+<!-- ===== CONTENIDO ===== -->
+
+<main>
+
+<section id="productos">
+
+<div class="titulo">
+
+<h2>Nuestras Prendas</h2>
+
+<p>
+Ofrecemos prendas de calidad para damas, varones, niñas y niños.
+</p>
+
+</div>
+
+<div class="cards">
+
+<!-- DAMAS -->
+
+<div class="card">
+
+<img src="C:\Users\USER02\Downloads\chica.jpg">
+
+<div class="card-content">
+
+<h3>Prendas para Damas</h3>
+
+<p>
+Moda urbana y deportiva de marcas Nike, Puma, Adidas y Punto.
+</p>
+
+<p class="precio">
+Desde S/. 79.90
+</p>
+ <!-- BOTÓN -->
+		<a href="C:\Users\USER02\Downloads\damas.html" class="btn">
+		 Ver Colección
+        </a>
+		
+   </div>
+
+</div>
+
+<!-- VARONES -->
+
+<div class="card">
+
+<img src="C:\Users\USER02\Downloads\chico.jpg">
+
+<div class="card-content">
+
+<h3>Prendas para Varones</h3>
+
+<p>
+Casacas, polos y ropa deportiva con diseños modernos.
+</p>
+
+<p class="precio">
+Desde S/. 89.90
+</p>
+<!-- BOTÓN -->
+		<a href="C:\Users\USER02\Downloads\varon.html" class="btn">
+		 Ver Colección
+        </a>
+
+</div>
+
+</div>
+
+<!-- NIÑAS -->
+
+<div class="card">
+
+<img src="C:\Users\USER02\Downloads\niña.jpg">
+
+<div class="card-content">
+
+<h3>Prendas para Niñas</h3>
+
+<p>
+Ropa cómoda, elegante y moderna para niñas.
+</p>
+
+<p class="precio">
+Desde S/. 59.90
+</p>
+<!-- BOTÓN -->
+		<a href="C:\Users\USER02\Downloads\niña.html" class="btn">
+		 Ver Colección
+        </a>
+
+</div>
+
+</div>
+
+<!-- NIÑOS -->
+
+<div class="card">
+
+<img src="C:\Users\USER02\Downloads\niño.jpg">
+
+<div class="card-content">
+
+<h3>Prendas para Niños</h3>
+
+<p>
+Moda deportiva infantil resistente y de calidad premium.
+</p>
+
+<p class="precio">
+Desde S/. 59.90
+</p><!-- BOTÓN -->
+		<a href="C:\Users\USER02\Downloads\niño.html" class="btn">
+		 Ver Colección
+        </a>
+
+</div>
+
+</div>
+
+
+
+<!-- UNIFORMES -->
+
+<div class="card">
+
+<img src="C:\Users\USER02\Downloads\uniforme2.jpg">
+
+<div class="card-content">
+
+<h3>Uniformes</h3>
+
+<p>
+Moda deportiva infantil resistente y de calidad premium.
+</p>
+
+<p class="precio">
+Desde S/. 59.90
+</p><!-- BOTÓN -->
+		<a href="C:\Users\USER02\Downloads\uniformes.html" class="btn">
+		 Ver Colección
+        </a>
+</div>
+
+</div>
+
+
+
+<!-- ACCESORIOS TEXTIL -->
+
+<div class="card">
+
+<img src="C:\Users\USER02\Downloads\accesorios.jpg">
+
+<div class="card-content">
+
+<h3>Accesorios Textil</h3>
+
+<p>
+Moda deportiva infantil resistente y de calidad premium.
+</p>
+
+<p class="precio">
+Desde S/. 59.90
+</p><!-- BOTÓN -->
+		<a href="C:\Users\USER02\Downloads\accesorios.html" class="btn">
+		 Ver Colección
+        </a>
+</div> 
+
+</div>
+
+
+
+
+
+
+
+
+<!-- SERVICIOS PERSONALIZADOS -->
+
+<div class="card">
+
+<img src="C:\Users\USER02\Downloads\servicios.jpg">
+
+<div class="card-content">
+
+<h3>Servicios Personalizados</h3>
+
+<p>
+Moda deportiva infantil resistente y de calidad premium.
+</p>
+
+<p class="precio">
+Desde S/. 59.90
+</p><!-- BOTÓN -->
+		<a href="C:\Users\USER02\Downloads\servicios personalizados.html" class="btn">
+		 Ver Colección
+        </a>
+</div> 
+
+</div>
+
+
+
+
+
+
+</section>
+
+
+
+
+</div>
+
+
+
+</section>
+
+
+<!-- ===== BENEFICIOS ===== -->
+
+<section class="beneficios" id="beneficios">
+
+<div class="titulo">
+
+<h2>¿Qué Ofrecemos?</h2>
+
+</div>
+
+<div class="beneficios-box">
+
+<div class="beneficio">
+
+<i class="fas fa-star"></i>
+
+<h3>Diseños Exclusivos</h3>
+
+<p>
+Modelos modernos y personalizados.
+</p>
+
+</div>
+
+<div class="beneficio">
+
+<i class="fas fa-check-circle"></i>
+
+<h3>Buenos Acabados</h3>
+
+<p>
+Calidad garantizada en cada prenda.
+</p>
+
+</div>
+
+<div class="beneficio">
+
+<i class="fas fa-tags"></i>
+
+<h3>Precios Accesibles</h3>
+
+<p>
+Los mejores precios para todos.
+</p>
+
+</div>
+
+<div class="beneficio">
+
+<i class="fas fa-ruler-combined"></i>
+
+<h3>Hecho a Tu Medida</h3>
+
+<p>
+Prendas confeccionadas según tu talla.
+</p>
+
+</div>
+
+<div class="beneficio">
+
+<i class="fas fa-shield-alt"></i>
+
+<h3>100% Confiable</h3>
+
+<p>
+Responsabilidad y compromiso garantizados.
+</p>
+
+</div>
+
+<div class="beneficio">
+
+<i class="fas fa-truck"></i>
+
+<h3>Entregas Puntuales</h3>
+
+<p>
+Delivery rápido y seguro.
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ===== SUCURSALES ===== -->
+
+<section class="sucursales" id="sucursales">
+
+<div class="titulo">
+
+<h2>Nuestras Sucursales</h2>
+
+</div>
+
+<div class="sucursal-box">
+
+<div class="sucursal">
+
+<h3>📍 Chupaca</h3>
+
+<p>
+JR Blanco Encalada S/N - Barrio Vista Alegre
+</p>
+
+<p>
+Ventas presenciales y delivery.
+</p>
+
+</div>
+
+<div class="sucursal">
+
+<h3>📍 Huancayo</h3>
+
+<p>
+Sucursal principal Huancayo.
+</p>
+
+<p>
+Atención de lunes a sábado.
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ===== MAPA ===== -->
+
+<section class="mapa">
+
+<div class="titulo">
+
+<h2>Ubicación</h2>
+
+</div>
+
+<iframe
+src="https://www.google.com/maps?q=JR+Blanco+Encalada+Chupaca&output=embed">
+</iframe>
+
+</section>
+
+</main>
+
+<!-- ===== FOOTER ===== -->
+
+<footer id="contacto">
+
+<div class="footer-container">
+
+<!-- MARCAS -->
+
+<div>
+
+<h3>Marcas Internacionales</h3>
+
+<a href="https://www.nike.com" target="_blank">
+Nike
+</a>
+
+<a href="https://us.puma.com" target="_blank">
+Puma
+</a>
+
+<a href="https://www.adidas.com" target="_blank">
+Adidas
+</a>
+
+<a href="#">
+Punto
+</a>
+
+</div>
+
+<!-- REDES -->
+
+<div>
+
+<h3>Redes Sociales</h3>
+
+<div class="social">
+
+<a href="https://wa.me/51902330885" target="_blank">
+<i class="fab fa-whatsapp"></i>
+</a>
+
+<a href="https://facebook.com" target="_blank">
+<i class="fab fa-facebook"></i>
+</a>
+
+<a href="https://tiktok.com" target="_blank">
+<i class="fab fa-tiktok"></i>
+</a>
+
+</div>
+
+<p>
+Facebook: Maricruz Aliaga Fernandez
+</p>
+
+<p>
+TikTok: Maricruz Aliaga Fernandez
+</p>
+
+</div>
+
+<!-- CONTACTO -->
+
+<div>
+
+<h3>Contacto</h3>
+
+<p>
+📍 JR Blanco Encalada S/N - Barrio Vista Alegre
+</p>
+
+<p>
+📞 WhatsApp: 902330885
+</p>
+
+<p>
+🚚 Delivery y Ventas Presenciales
+</p>
+
+</div>
+
+</div>
+
+<div class="copy">
+
+© 2026 MODA PARA TODOS - Todos los derechos reservados
+
+</div>
+
+</footer>
+
+
+<script>
+function abrirChat(){
+    document.getElementById("chat").style.display="block";
+}
+
+function cerrarChat(){
+    document.getElementById("chat").style.display="none";
+}
+
+function respuesta(opcion){
+
+    let texto="";
+
+    if(opcion=="ropa"){
+        texto="👗 Tenemos ropa para damas, varones, niños y niñas.";
+    }
+
+    if(opcion=="horario"){
+        texto="🕒 Atendemos de lunes a viernes de 10:00 a.m. a 8:00 p.m.";
+    }
+
+    if(opcion=="ubicacion"){
+        texto="📍 Nos encontramos en Chupaca, Junín .";
+    }
+
+    document.getElementById("respuesta").innerHTML=
+    "<br><b>"+texto+"</b>";
+
+}
+</script> 
+ 
+ 
+</body>
+
+</html>
